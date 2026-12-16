@@ -1,25 +1,25 @@
 class Llmux < Formula
   desc "Local AI API gateway and multiplexer"
   homepage "https://github.com/zhMoody/llmux-cli-rs"
-  version "0.5.28"
+  version "0.5.29"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.28/llmux-aarch64-apple-darwin.tar.xz"
-      sha256 "e2f8baaca4cddc26b4eb502c91a579b6439b18958c1f08209a4d516abf0c9a7b"
+      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.29/llmux-aarch64-apple-darwin.tar.xz"
+      sha256 "bce2569b11dfbc02a5dbff8960c69d620c4d8f2425142af0bb926aa9a1803fe6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.28/llmux-x86_64-apple-darwin.tar.xz"
-      sha256 "6e9e485f3363fbdab8b7a9bb7510664e16fb664c1bf45a2fb4b4b999c74b2cb1"
+      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.29/llmux-x86_64-apple-darwin.tar.xz"
+      sha256 "6168aec81e67954b3918b36cef41cc26fadfaa8354156d44b3f9eef289e495ab"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.28/llmux-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "66fe36ff64c416991b7af33523b839d69244b35fb101b081508bc9d97a33a79b"
+      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.29/llmux-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "784cf1da0af926f14653db0a74c5c9a00412ce1dbde51ad083edb8fd84404b2b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.28/llmux-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "7d622b5a5d791b6facf3f9e9d62be4d7f845e0876e20b6365f9db7117fc8e59e"
+      url "https://github.com/zhMoody/llmux-cli-rs/releases/download/v0.5.29/llmux-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5a4b48f8af1ef91e71d1636723a1b8e7e53c4c0c581ccce5b25a4ca255d12a95"
     end
   end
   license "AGPL-3.0"
