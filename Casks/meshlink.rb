@@ -1,11 +1,11 @@
 cask "meshlink" do
-  version "1.0.11"
-  sha256 "19c11429d5f671271e61951be87fb102ee851f525a0d0bdef4db0c78f3cec96a"
+  version "1.0.12"
+  sha256 "dbaabe89daf75a04c692d148087ba624b28c1eb1b8e9a6f5a00c0093db0dfc0b"
 
-  url "https://github.com/zhMoody/MeshLink/releases/download/v#{version}/meshlink-#{version}-macos-arm64.pkg"
+  url "https://github.com/zhMoody/meshlink-releases/releases/download/v#{version}/meshlink-#{version}-macos-arm64.pkg"
   name "MeshLink"
   desc "Zero-account private mesh network with WireGuard, NAT traversal and MagicDNS"
-  homepage "https://github.com/zhMoody/MeshLink"
+  homepage "https://github.com/zhMoody/meshlink-releases"
 
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
