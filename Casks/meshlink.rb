@@ -1,6 +1,6 @@
 cask "meshlink" do
-  version "1.0.12"
-  sha256 "dbaabe89daf75a04c692d148087ba624b28c1eb1b8e9a6f5a00c0093db0dfc0b"
+  version "1.1.0"
+  sha256 "8026b3b2ecf558ee5f34d484cb85c704951126d5082cd6fcf8006f22e86e405e"
 
   url "https://github.com/zhMoody/meshlink-releases/releases/download/v#{version}/meshlink-#{version}-macos-arm64.pkg"
   name "MeshLink"
